@@ -1,0 +1,34 @@
+name: Bug Report (Early Access)
+description: Report a bug in the IZN AI web app, Android app, or website
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping improve IZN AI. Please do **not** include personal documents, passwords, or private phone numbers in public issues."
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Web app (al-izn.com/app)
+        - Android APK
+        - iPhone / iPad (Safari)
+        - Website / Store
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open...
+        2. Tap...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
