@@ -35,6 +35,13 @@ Web app, Android, and iPhone/iPad through Safari. 11 languages, including Englis
 
 Live and in early access. The first 1,000 members get Premium free for 12 months. The free tier stays free.
 
+## Trust, Privacy & Community Hub
+
+- **[Privacy & Sovereign Architecture](PRIVACY_ARCHITECTURE.md)** — data-residency boundaries, consent gates, and self-hosted LLM data flow
+- **[Security Policy](SECURITY.md)** — responsible vulnerability disclosure & response targets
+- **[Public Roadmap](ROADMAP.md)** — live capabilities and upcoming UAE/GCC milestones
+- **[Feedback & Bug Tracker](https://github.com/NoorSiddiquiDubai/izn-ai/issues)** — file early-access bug reports or feature requests
+
 ## Built by
 
 Noor Siddiqui, founder, Dubai. Thirteen years in B2B trade and compliance before this. I build IZN AI as a solo founder directing AI coding agents under a strict evidence-first contract, which I've published here: [ai-agent-working-contract](https://github.com/NoorSiddiquiDubai/ai-agent-working-contract).

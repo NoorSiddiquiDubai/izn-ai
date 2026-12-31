@@ -1,0 +1,32 @@
+name: Feature Request
+description: Suggest a new capability or GCC/UAE workflow for IZN AI
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      placeholder: Describe the workflow or pain point in Dubai / UAE / GCC...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Product Area
+      options:
+        - Private AI Assistants
+        - Verified Directory
+        - Document Vault & Compliance
+        - Mediation
+        - LedgerIQ
+        - Messaging / Calls
+        - Family Safety
+        - Other
+    validations:
+      required: true
